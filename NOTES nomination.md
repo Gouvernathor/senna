@@ -1,15 +1,15 @@
 # Dispositions communes
 
-Un gouvernement est nommé, ou approuvé par une chambre (sous réserve de recevabilité, priorité…) :
+Un gouvernement est nommé par une chambre (sous réserve de recevabilité, priorité…) :
 - par un vote de la majorité absolue des membres de la chambre
 - par la première pétition lors d'un processus de pétition de gouvernement
 
 La chambre auprès de laquelle le gouvernement est responsable peut changer sa composition (de façon constructive), par un vote de la majorité absolue de ses membres.
 
-Le sénat peut voter la confiance à un gouvernement nommé par l'assemblée (à la majorité absolue de ses membres), de manière à ce qu'il ne finisse pas minoritaire même si il devait perdre la majorité de l'assemblée.
+Une chambre où le gouvernement en place est minoritaire peut voter son approbation (à la majorité absolue de ses membres).
+Ceci élève sa priorité, sauf dans le cas où le sénat approuve un gouvernement majoritaire à l'assemblée, auquel cas ça sert simplement à assurer le gouvernement de ne pas devenir minoritaire même si il devait perdre la majorité à l'assemblée.
 
-Lorsque le poste de chancelier est vacant (démission immédiate, mort, destitution...), le vice-chancelier prévu par la pétition, si il existe, assure l'intérim.
-Sinon, c'est le président de l'assemblée nationale qui assure l'intérim de la chancellerie.
+Lorsque le poste de chancelier est vacant (démission immédiate, mort, destitution...), l'intérim est assuré par le vice-chancelier prévu par la pétition, si il existe, ou à défaut par le président de l'assemblée nationale.
 
 Lorsqu'un autre poste est vacant au sein du gouvernement :
 - soit c'est à l'initiative du parlement, et la chambre a prévu un remplacement, dans ce cas on amende la pétition et c'est fini,
