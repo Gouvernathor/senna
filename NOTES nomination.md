@@ -20,7 +20,8 @@ Elle peut donc en nommer un nouveau quand aucun gouvernement n'est majo au séna
 - le gouvernement/chancelier est démissionnaire,
 - l'assemblée vient d'être renouvelée,
 - le poste de chancelier est vacant (ou assuré par intérim) (cas de mort, de démission ayant pris son effet, de destitution...),
-- le gouvernement en place avait été nommé de manière majoritaire, par l'assemblée ou le sénat, mais il vient de devenir minoritaire.
+- le gouvernement en place avait été nommé de manière majoritaire, par l'assemblée ou le sénat, mais il vient de devenir minoritaire
+  - sauf si ça crée un loophole pour remplacer un gouvernement minoritaire en utilisant un gouvernement majoritaire éphémère comme intermédiaire
 
 ## Questions
 
@@ -33,6 +34,18 @@ contraintes :
 Les motions de censure existent-elles ? Si oui, constructives ou non ? Et individuelles ou collectives ?
 contraintes :
 - risque de court-circuiter le système de pétitions de gouvernement et les contraintes de majorité
+
+## Archétypes
+
+Quatre grands cas possibles pour gérer les pétitions:
+
+1. toutes les pétitions existent en permanence, les parlementaires ajoutent et retirent leurs signatures librement en permanence.
+  - le gouvernement est remplacé par l'adoption d'une motion de censure (non-constructive recevable uniquement si le gouvernement n'est pas première pétition)
+  - ou après une "période de carence" qu'il passe en n'étant plus la première pétition
+  - sauf quand le gouvernement est minoritaire
+2. seule la pétition du gouvernement courant existe et peut être modifiées en-dehors de périodes de pétitions bien délimitées
+3. la pétition du gouvernement est gelée (ses signatures sauvegardées) et ressuscitée entre deux périodes de pétitions (sauf renouvellement de l'assemblée ou cas spécifiques)
+4. aucune pétition de gouvernement n'existe en-dehors de périodes de pétitions bien délimitées
 
 
 # old
