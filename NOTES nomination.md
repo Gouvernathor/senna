@@ -22,6 +22,18 @@ Elle peut donc en nommer un nouveau quand aucun gouvernement n'est majo au séna
 - le poste de chancelier est vacant (ou assuré par intérim) (cas de mort, de démission ayant pris son effet, de destitution...),
 - le gouvernement en place avait été nommé de manière majoritaire, par l'assemblée ou le sénat, mais il vient de devenir minoritaire.
 
+## Questions
+
+Dans quelles conditions une période de pétitions de gouvernement peut-elle être ouverte ?
+contraintes :
+- trop facilement et l'opposition peut les spammer
+- risque de mettre en jeu politiquement la responsabilité du gouvernement minoritaire
+- risque qu'une minorité arrive à faire tomber une majorité
+
+Les motions de censure existent-elles ? Si oui, constructives ou non ? Et individuelles ou collectives ?
+contraintes :
+- risque de court-circuiter le système de pétitions de gouvernement et les contraintes de majorité
+
 
 # old
 
